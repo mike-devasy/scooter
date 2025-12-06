@@ -1020,7 +1020,7 @@ textarea.input {
   padding-left: 2.375rem;
   padding-block: 1.6875rem;
 }
-.form-subscribe__button {
+.form-subscribe__button.button {
   line-height: 1.4;
   font-size: 1.25rem;
   padding: 1.6875rem 3.3125rem;
@@ -1227,7 +1227,7 @@ body::after {
   .form-subscribe__input {
     padding-block: 0.8125rem;
   }
-  .form-subscribe__button {
+  .form-subscribe__button.button {
     padding-block: 0.8125rem;
   }
 }
@@ -2022,7 +2022,7 @@ body::after {
     background-color: #ffffff;
     translate: 0 -1.25rem;
   }
-  .form-subscribe__button:hover {
+  .form-subscribe__button.button:hover {
     background-color: #fff;
     color: #42454A;
   }
